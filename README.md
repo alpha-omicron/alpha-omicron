@@ -1,0 +1,3 @@
+- 👋 Hi, I’m @alpha-omicron
+- 👀 I’m interested in math
+- 🌱 I’m currently learning rust
